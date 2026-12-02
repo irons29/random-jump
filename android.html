@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>ページ移動</title>
+  <script>
+    // ▼ ここにAndroid用のURLを書きます ▼
+    const urls = [
+      "https://ad.challenging.jp/link.php?i=pijgs1uixr7u&m=mi9cvyq2pbt0",
+      "https://mild3.top/kamihimePJ",
+      "https://mild3.top/BigoLive",
+      "https://mild3.top/Miraimind",
+      "https://mild3.top/ComfyClub",
+      "https://mild3.top/madamuTV",
+      "https://mild3.top/CHATPIA",
+      "https://mild3.top/AngelLive",
+      "https://mild3.top/renkatouitsu",
+      "https://ad.challenging.jp/link.php?i=pieitpc5r4io&m=mi9cvyq2pbt0"
+    ];
+    // ▲ 最後のURL以外は、必ず末尾に「,（カンマ）」をつけてください ▲
+
+    const randomIndex = Math.floor(Math.random() * urls.length);
+    window.location.replace(urls[randomIndex]);
+  </script>
+</head>
+<body>
+  <p>画面を移動しています...</p>
+</body>
+</html>
